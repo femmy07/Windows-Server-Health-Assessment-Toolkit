@@ -1,0 +1,11 @@
+reports/
+private/
+*.html
+*.csv
+*.log
+*.json
+.env
+!sample/Demo.csv
+!sample/Demo.html
+!sample/HealthyDemo.csv
+!sample/HealthyDemo.html
